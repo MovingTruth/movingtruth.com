@@ -1,6 +1,11 @@
 {{ define "main" }}
 
-<article class="piece">
+{{ $showYinYang := false }}
+{{ with .File }}
+  {{ $showYinYang = eq .TranslationBaseName "08-what-if-yin-and-yang-are-quantum" }}
+{{ end }}
+
+<article class="piece{{ if $showYinYang }} piece--yin-yang{{ end }}">
 
   <header class="piece-header">
     <div class="piece-meta">
@@ -12,9 +17,20 @@
     <time class="piece-date">{{ .Date.Format "January 2, 2006" }}</time>
   </header>
 
+  {{ if $showYinYang }}
+  <div class="piece-yin-yang-marker piece-yin-yang-marker--top">
+    {{ partial "yin-yang.html" . }}
+  </div>
+  {{ end }}
+
   <div class="piece-body">
     {{ .Content }}
   </div>
+  {{ if $showYinYang }}
+  <div class="piece-yin-yang-marker piece-yin-yang-marker--bottom">
+    {{ partial "yin-yang.html" . }}
+  </div>
+  {{ end }}
   <div id="piece-body-end"></div>
 
   {{/*
