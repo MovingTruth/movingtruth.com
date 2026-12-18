@@ -1,0 +1,82 @@
+{{ define "bodyclass" }}inner crossroads-body{{ end }}
+
+{{ define "main" }}
+{{/* The crossroads keeps every available path in one visible field, then explicitly points
+     downward to the complete founding declaration so no content feels hidden. */}}
+<section class="crossroads-hero" aria-labelledby="crossroads-title">
+  <div class="crossroads-hero__veil" aria-hidden="true"></div>
+  <div class="crossroads-hero__inner">
+    <header class="crossroads-heading">
+      <p class="crossroads-eyebrow">{{ i18n "paths_entered" }}</p>
+      <h1 id="crossroads-title">{{ i18n "paths_heading" }}</h1>
+      <p>{{ i18n "paths_intro" }}</p>
+    </header>
+
+    <nav class="crossroads-paths" aria-label="{{ i18n "paths_nav_label" }}">
+      <a href="{{ "series" | relLangURL }}" class="crossroads-path crossroads-path--stories">
+        <span class="crossroads-path__number" aria-hidden="true">01</span>
+        <span class="crossroads-path__eyebrow">{{ i18n "paths_stories_eyebrow" }}</span>
+        <span class="crossroads-path__title">{{ i18n "paths_stories_title" }}</span>
+        <span class="crossroads-path__description">{{ i18n "paths_stories_description" }}</span>
+        <span class="crossroads-path__action">{{ i18n "paths_stories_action" }} <span aria-hidden="true">&#8594;</span></span>
+      </a>
+
+      <a href="{{ "latest" | relLangURL }}" class="crossroads-path crossroads-path--latest">
+        <span class="crossroads-path__number" aria-hidden="true">02</span>
+        <span class="crossroads-path__eyebrow">{{ i18n "paths_latest_eyebrow" }}</span>
+        <span class="crossroads-path__title">{{ i18n "paths_latest_title" }}</span>
+        <span class="crossroads-path__description">{{ i18n "paths_latest_description" }}</span>
+        <span class="crossroads-path__action">{{ i18n "paths_latest_action" }} <span aria-hidden="true">&#8594;</span></span>
+      </a>
+
+      <a href="{{ "gallery" | relLangURL }}" class="crossroads-path crossroads-path--gallery">
+        <span class="crossroads-path__number" aria-hidden="true">03</span>
+        <span class="crossroads-path__eyebrow">{{ i18n "paths_gallery_eyebrow" }}</span>
+        <span class="crossroads-path__title">{{ i18n "paths_gallery_title" }}</span>
+        <span class="crossroads-path__description">{{ i18n "paths_gallery_description" }}</span>
+        <span class="crossroads-path__action">{{ i18n "paths_gallery_action" }} <span aria-hidden="true">&#8594;</span></span>
+      </a>
+
+      {{/* The Museum is intentionally not a dead link. This honest threshold
+           establishes the future institution without implying that it is open. */}}
+      <div class="crossroads-path crossroads-path--museum" role="group" aria-labelledby="museum-path-title" aria-describedby="museum-path-status">
+        <span class="crossroads-path__number" aria-hidden="true">04</span>
+        <span class="crossroads-path__eyebrow">{{ i18n "paths_museum_eyebrow" }}</span>
+        <span class="crossroads-path__title" id="museum-path-title">{{ i18n "paths_museum_title" }}</span>
+        <span class="crossroads-path__description">{{ i18n "paths_museum_description" }}</span>
+        <span class="crossroads-path__status" id="museum-path-status">{{ i18n "paths_museum_status" }}</span>
+      </div>
+    </nav>
+
+    <a href="#founding-declaration" class="crossroads-continue">
+      <span>{{ i18n "paths_continue" }}</span>
+      <span class="crossroads-continue__arrow" aria-hidden="true">&#8595;</span>
+    </a>
+  </div>
+</section>
+
+{{/* The complete founding declaration is part of the journey rather than
+     being hidden behind About. About remains the route to the fuller mission,
+     commitments, and origin after the visitor reaches the final line. */}}
+<section class="founding-declaration" id="founding-declaration" aria-labelledby="declaration-title">
+  <div class="founding-declaration__mark" aria-hidden="true">
+    <img src="/logo.png" alt="" />
+  </div>
+  <p class="founding-declaration__eyebrow">{{ i18n "paths_declaration_eyebrow" }}</p>
+  <h2 id="declaration-title">{{ i18n "paths_declaration_title" }}</h2>
+
+  <blockquote class="founding-declaration__words">
+    <p>{{ i18n "paths_declaration_p1" }}</p>
+
+    <p>{{ i18n "paths_declaration_p2" }}</p>
+
+    <p>{{ i18n "paths_declaration_p3" }}</p>
+
+    <p>{{ i18n "paths_declaration_p4" }}</p>
+
+    <p class="founding-declaration__final">{{ i18n "paths_declaration_final" }}</p>
+  </blockquote>
+
+  <a href="{{ "about" | relLangURL }}" class="founding-declaration__about">{{ i18n "paths_about" }} <span aria-hidden="true">&#8594;</span></a>
+</section>
+{{ end }}

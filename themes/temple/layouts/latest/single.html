@@ -1,0 +1,40 @@
+{{ define "main" }}
+{{/* Latest is deliberately chronological rather than another series index.
+     Only pages with a numbered part are included, which keeps gallery items,
+     utility pages, and creator messages out of the story archive. */}}
+{{ $stories := where .Site.RegularPages "Params.part" "gt" 0 }}
+
+<section class="latest-stories" aria-labelledby="latest-stories-title">
+  <header class="latest-stories__heading">
+    <p class="latest-stories__eyebrow">{{ i18n "latest_eyebrow" }}</p>
+    <h1 id="latest-stories-title">{{ i18n "latest_title" }}</h1>
+    <p>{{ i18n "latest_intro" }}</p>
+  </header>
+
+  <div class="latest-stories__timeline">
+    {{ range ($stories.GroupByDate "2006-01" "desc") }}
+    <section class="latest-month" aria-labelledby="latest-{{ .Key | urlize }}">
+      {{ $monthPage := index .Pages.ByDate.Reverse 0 }}
+      <h2 id="latest-{{ .Key | urlize }}">{{ $monthPage.Date | time.Format "January 2006" }}</h2>
+      <div class="latest-month__items">
+        {{ range .Pages.ByDate.Reverse }}
+        <a href="{{ .Permalink }}" class="latest-story">
+          <time datetime="{{ .Date.Format "2006-01-02" }}" class="latest-story__date">{{ .Date | time.Format "Jan 2" }}</time>
+          <span class="latest-story__body">
+            <span class="latest-story__series">{{ .Parent.Title }}</span>
+            <span class="latest-story__title">{{ .Title }}</span>
+            {{ with .Description }}<span class="latest-story__description">{{ . }}</span>{{ end }}
+          </span>
+          <span class="latest-story__arrow" aria-hidden="true">&#8594;</span>
+        </a>
+        {{ end }}
+      </div>
+    </section>
+    {{ end }}
+  </div>
+
+  <div class="latest-stories__back">
+    <a href="{{ "paths" | relLangURL }}"><span class="latest-stories__back-arrow" aria-hidden="true">&#8592;</span> {{ i18n "latest_back" }}</a>
+  </div>
+</section>
+{{ end }}

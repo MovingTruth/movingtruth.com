@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="{{ .Language.Lang }}">
+<html lang="{{ .Language.Lang }}"{{ if eq .Language.Lang "ar" }} dir="rtl"{{ end }}>
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -31,13 +31,13 @@
   <main class="ld-content">
     <h1 class="ld-title">{{ .Site.Title }}</h1>
     <p class="ld-tagline">{{ .Site.Params.tagline }}</p>
-    <a href="{{ if eq .Language.Lang "en" }}{{ "choose" | relLangURL }}{{ else }}{{ "series" | relLangURL }}{{ end }}" class="ld-enter-btn">Enter Your Inner Temple<br><span>and learn.</span></a>
+    <a href="{{ "choose" | relLangURL }}" class="ld-enter-btn">{{ i18n "landing_enter" }}<br><span>{{ i18n "landing_learn" }}</span></a>
   </main>
 
   <div class="ld-bottom">
     <img src="/logo.png" alt="" class="ld-logo" aria-hidden="true" />
     {{ if .Site.Params.showSubtitle }}
-    <p class="ld-author">by {{ .Site.Params.author }}</p>
+    <p class="ld-author">{{ i18n "landing_by" }} {{ .Site.Params.author }}</p>
     {{ end }}
   </div>
 
@@ -48,7 +48,7 @@
     function sGet(s, k) { try { return s.getItem(k); } catch (e) { return null; } }
     if (sGet(localStorage, THEME_KEY) && sGet(localStorage, REMEMBER_KEY)) {
       var btn = document.querySelector('.ld-enter-btn');
-      if (btn) btn.href = '{{ "series" | relLangURL }}';
+      if (btn) btn.href = '{{ "paths" | relLangURL }}';
     }
   })();
   </script>
