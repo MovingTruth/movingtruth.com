@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="{{ .Language.Lang }}"{{ if eq .Language.Lang "ar" }} dir="rtl"{{ end }}>
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Choose Your Path — {{ .Site.Title }}</title>
+  <title>{{ i18n "choose_page_title" }} — {{ .Site.Title }}</title>
   <link rel="preload" as="image" href="/images/temple-bg.jpg" />
   <link rel="preload" as="image" href="/images/temple-bg-light.jpg" />
   <link rel="icon" type="image/x-icon" href="/favicon.ico" />
@@ -19,25 +19,25 @@
 <body class="landing-split">
 
   <header class="ls-header">
-    <h1 class="ls-title">Choose your path.</h1>
-    <p class="ls-author">Select a theme to enter.</p>
+    <h1 class="ls-title">{{ i18n "choose_heading" }}</h1>
+    <p class="ls-author">{{ i18n "choose_instruction" }}</p>
   </header>
 
   <div class="ls-halves">
 
-    <div class="ls-half ls-half--dark" id="pick-dark" tabindex="0" role="button" aria-label="Enter in dark theme">
+    <div class="ls-half ls-half--dark" id="pick-dark" tabindex="0" role="button" aria-label="{{ i18n "choose_dark_aria" }}">
       <div class="ls-half-text">
-        <p class="ls-half-label">Dark</p>
-        <p class="ls-half-sub">Still water. Deep earth.</p>
+        <p class="ls-half-label">{{ i18n "choose_dark" }}</p>
+        <p class="ls-half-sub">{{ i18n "choose_dark_sub" }}</p>
       </div>
     </div>
 
     <div class="ls-divider" aria-hidden="true"></div>
 
-    <div class="ls-half ls-half--light" id="pick-light" tabindex="0" role="button" aria-label="Enter in light theme">
+    <div class="ls-half ls-half--light" id="pick-light" tabindex="0" role="button" aria-label="{{ i18n "choose_light_aria" }}">
       <div class="ls-half-text">
-        <p class="ls-half-label">Light</p>
-        <p class="ls-half-sub">Open sky. Warm stone.</p>
+        <p class="ls-half-label">{{ i18n "choose_light" }}</p>
+        <p class="ls-half-sub">{{ i18n "choose_light_sub" }}</p>
       </div>
     </div>
 
@@ -46,7 +46,7 @@
   <footer class="ls-footer">
     <label class="ls-remember-label" for="ls-remember">
       <input type="checkbox" id="ls-remember" class="ls-remember-check" />
-      <span>Remember my choice</span>
+      <span>{{ i18n "choose_remember" }}</span>
     </label>
   </footer>
 
@@ -54,7 +54,7 @@
   (function () {
     var THEME_KEY    = 'mt_theme';
     var REMEMBER_KEY = 'mt_theme_remember';
-    var seriesURL    = {{ "series" | relURL | jsonify | safeJS }};
+    var destinationURL = {{ "paths" | relLangURL | jsonify | safeJS }};
 
     function sGet(s, k) { try { return s.getItem(k); } catch (e) { return null; } }
     function sSet(s, k, v) { try { s.setItem(k, v); } catch (e) {} }
@@ -76,7 +76,7 @@
         sDel(localStorage, REMEMBER_KEY);
       }
       document.documentElement.setAttribute('data-theme', theme);
-      window.location.href = seriesURL;
+      window.location.href = destinationURL;
     }
 
     ['pick-dark', 'pick-light'].forEach(function (id) {
