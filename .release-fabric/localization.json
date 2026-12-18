@@ -5964,6 +5964,94 @@
           "translationSha256": "6d296a8156a0b80728574a996f31c2dad746019796db03f328a02314cafa8bd2"
         }
       }
+    },
+    {
+      "coverage": {
+        "policy": "translated"
+      },
+      "id": "mt.content.0075",
+      "path": "content/what-if/08-what-if-yin-and-yang-are-quantum.md",
+      "sourceSha256": "d2c4e529b861b3281b6b6139b25ac0c57450a241e834205454bd0aff8f7df5e5",
+      "translations": {
+        "ar": {
+          "basis": "translated",
+          "review": "unreviewed",
+          "sourceBaseline": "d2c4e529b861b3281b6b6139b25ac0c57450a241e834205454bd0aff8f7df5e5",
+          "translationSha256": "06eb7e11d7aabcd5ac10316c0a0de2f5e9fe6f82fa858781ee8a13db68adfbe5"
+        },
+        "de": {
+          "basis": "translated",
+          "review": "unreviewed",
+          "sourceBaseline": "d2c4e529b861b3281b6b6139b25ac0c57450a241e834205454bd0aff8f7df5e5",
+          "translationSha256": "5d54d5bf81c93a2855eebf6979e930b6cdb3dbc55a1ad58d226b5f746612e259"
+        },
+        "es": {
+          "basis": "translated",
+          "review": "unreviewed",
+          "sourceBaseline": "d2c4e529b861b3281b6b6139b25ac0c57450a241e834205454bd0aff8f7df5e5",
+          "translationSha256": "b9290f59109b1f7ad0ed10ce56f0051c81c92d1afda119f0d9a0cef23112111b"
+        },
+        "fr": {
+          "basis": "translated",
+          "review": "unreviewed",
+          "sourceBaseline": "d2c4e529b861b3281b6b6139b25ac0c57450a241e834205454bd0aff8f7df5e5",
+          "translationSha256": "92585201908726399fde841a3d416b8b70e5f7acd5bd368360f820a70524247c"
+        },
+        "hi": {
+          "basis": "translated",
+          "review": "unreviewed",
+          "sourceBaseline": "d2c4e529b861b3281b6b6139b25ac0c57450a241e834205454bd0aff8f7df5e5",
+          "translationSha256": "5c6b470bb33e95cf113a8b35293adbb96c71ffa1717c9da9872fbb47426397aa"
+        },
+        "it": {
+          "basis": "translated",
+          "review": "unreviewed",
+          "sourceBaseline": "d2c4e529b861b3281b6b6139b25ac0c57450a241e834205454bd0aff8f7df5e5",
+          "translationSha256": "d96b818e4b98a918302e0eefbfca0c2baadd641abcc305c58ad78c05ace8de05"
+        },
+        "ja": {
+          "basis": "translated",
+          "review": "unreviewed",
+          "sourceBaseline": "d2c4e529b861b3281b6b6139b25ac0c57450a241e834205454bd0aff8f7df5e5",
+          "translationSha256": "a0e45f298e285d2226efb9913083ff5b3701ed252d9345d3f781b2b9bbad7d3a"
+        },
+        "ko": {
+          "basis": "translated",
+          "review": "unreviewed",
+          "sourceBaseline": "d2c4e529b861b3281b6b6139b25ac0c57450a241e834205454bd0aff8f7df5e5",
+          "translationSha256": "5e672d4d1f75515458fdfaae6c2e9e16a8893527aeb2bff8ed212ddf1916ec06"
+        },
+        "nl": {
+          "basis": "translated",
+          "review": "unreviewed",
+          "sourceBaseline": "d2c4e529b861b3281b6b6139b25ac0c57450a241e834205454bd0aff8f7df5e5",
+          "translationSha256": "75cf259e5ca2e6f191f45afb30ca026557a37e57360523f1d8566242f1fdc72f"
+        },
+        "pt": {
+          "basis": "translated",
+          "review": "unreviewed",
+          "sourceBaseline": "d2c4e529b861b3281b6b6139b25ac0c57450a241e834205454bd0aff8f7df5e5",
+          "translationSha256": "9c951c3181901da3d931d7f1158cc07b30379455e29aa31e01b03f471eda16e6"
+        },
+        "ru": {
+          "basis": "translated",
+          "review": "unreviewed",
+          "sourceBaseline": "d2c4e529b861b3281b6b6139b25ac0c57450a241e834205454bd0aff8f7df5e5",
+          "translationSha256": "ace6813573fbdb3db2a975530e5c1e8b4d100bf7b53d966c4596ace6a716b523"
+        },
+        "th": {
+          "basis": "translated",
+          "review": "unreviewed",
+          "sourceBaseline": "d2c4e529b861b3281b6b6139b25ac0c57450a241e834205454bd0aff8f7df5e5",
+          "translationSha256": "f6e18bd2d6037eda51794e4d8d36e907ddd6fb7325409107813855762ca7efb8"
+        },
+        "zh": {
+          "basis": "translated",
+          "review": "unreviewed",
+          "sourceBaseline": "d2c4e529b861b3281b6b6139b25ac0c57450a241e834205454bd0aff8f7df5e5",
+          "translationSha256": "c0e930a289443430b003e63f02ef6db94cb8b3fd1eed745db028bcc95856881e"
+        }
+      }
     }
   ],
   "interface": [
