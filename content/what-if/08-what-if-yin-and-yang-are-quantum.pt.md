@@ -232,6 +232,16 @@ Nenhuma luz é sem responsabilidade.
 
 E nenhum de nós está separado do equilíbrio que pedimos ao mundo que restaure.
 
+Meu pai faleceu há pouco.
+
+Em alguns aspectos, éramos polos opostos. Em outros, éramos iguais.
+
+No zodíaco chinês, ele era Cão. Eu sou Dragão.
+
+Estávamos destinados a nos enfrentar e, ainda assim, a aprender um com o outro.
+
+Acho que fizemos isso.
+
 **Se tudo é quântico, e cada parte da realidade participa do movimento do todo, o universo está se corrigindo ao nosso redor — ou está se corrigindo através de nós?**
 
 ---

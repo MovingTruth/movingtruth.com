@@ -232,6 +232,16 @@ Nessuna luce è senza responsabilità.
 
 E nessuno di noi è separato dall’equilibrio che chiediamo al mondo di ristabilire.
 
+Mio padre è mancato da poco.
+
+Per certi versi eravamo agli antipodi. Per altri eravamo uguali.
+
+Nello zodiaco cinese, lui era Cane. Io sono Drago.
+
+Eravamo destinati a scontrarci, eppure a imparare l’uno dall’altro.
+
+Credo che l’abbiamo fatto.
+
 **Se tutto è quantistico, e ogni parte della realtà partecipa al movimento dell’intero, l’universo si sta correggendo intorno a noi — o si sta correggendo attraverso di noi?**
 
 ---

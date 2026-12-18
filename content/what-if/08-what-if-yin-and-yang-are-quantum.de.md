@@ -232,6 +232,16 @@ Kein Licht ist ohne Verantwortung.
 
 Und niemand von uns ist getrennt von dem Gleichgewicht, um dessen Wiederherstellung wir die Welt bitten.
 
+Mein Vater ist vor Kurzem gestorben.
+
+In manchem waren wir Gegenpole. In anderem waren wir gleich.
+
+Im chinesischen Tierkreis war er Hund. Ich bin Drache.
+
+Wir waren dazu bestimmt, aneinanderzugeraten – und doch voneinander zu lernen.
+
+Ich glaube, das haben wir getan.
+
 **Wenn alles Quantennatur hat und jeder Teil der Wirklichkeit an der Bewegung des Ganzen teilhat – korrigiert sich das Universum dann um uns herum, oder korrigiert es sich durch uns?**
 
 ---

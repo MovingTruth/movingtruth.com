@@ -232,6 +232,16 @@ Aucune lumière n’est sans responsabilité.
 
 Et aucun d’entre nous n’est séparé de l’équilibre que nous demandons au monde de rétablir.
 
+Mon père vient de nous quitter.
+
+À certains égards, nous étions aux antipodes l’un de l’autre. À d’autres, nous étions semblables.
+
+Dans le zodiaque chinois, il était Chien. Je suis Dragon.
+
+Nous étions faits pour nous affronter, et pourtant pour apprendre l’un de l’autre.
+
+Je crois que nous l’avons fait.
+
 **Si tout est quantique, et si chaque part de la réalité participe au mouvement du tout, l’univers se corrige-t-il autour de nous — ou se corrige-t-il à travers nous ?**
 
 ---

@@ -232,6 +232,16 @@ No light is without responsibility.
 
 And none of us is separate from the balance we are asking the world to restore.
 
+My father just passed.
+
+In some ways, we were polar opposites. In other ways, we were the same.
+
+He was a Dog. I am a Dragon.
+
+We were meant to fight each other, yet learn from each other.
+
+I think we did that.
+
 **If everything is quantum, and every part of reality participates in the movement of the whole, is the universe correcting itself around us—or is it correcting itself through us?**
 
 ---

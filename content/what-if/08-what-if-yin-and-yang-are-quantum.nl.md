@@ -232,6 +232,16 @@ Geen licht is zonder verantwoordelijkheid.
 
 En niemand van ons staat los van het evenwicht dat we de wereld vragen te herstellen.
 
+Mijn vader is net overleden.
+
+In sommige opzichten waren we elkaars tegenpolen. In andere waren we hetzelfde.
+
+In de Chinese dierenriem was hij een Hond. Ik ben een Draak.
+
+We waren voorbestemd om met elkaar te botsen, en toch van elkaar te leren.
+
+Ik denk dat we dat gedaan hebben.
+
 **Als alles van kwantumaard is, en elk deel van de werkelijkheid deelneemt aan de beweging van het geheel, corrigeert het universum zich dan om ons heen — of corrigeert het zich door ons heen?**
 
 ---
