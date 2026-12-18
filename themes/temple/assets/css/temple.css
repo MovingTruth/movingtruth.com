@@ -1204,6 +1204,62 @@ body.inner { min-height: 100vh; display: flex; flex-direction: column; }
 
 .piece-date { font-size: 0.8rem; color: var(--text-muted); letter-spacing: 0.06em; }
 
+/* The yin-yang quantum story is framed by the symbol it explores. */
+.piece--yin-yang .piece-header {
+  margin-bottom: 1.75rem;
+}
+
+.piece-yin-yang-marker {
+  display: flex;
+  justify-content: center;
+  color: var(--accent);
+}
+
+.piece-yin-yang-marker--top {
+  margin-bottom: 2.75rem;
+}
+
+.piece-yin-yang-marker--bottom {
+  margin-bottom: 3.5rem;
+}
+
+.piece-yin-yang-icon {
+  display: block;
+  width: clamp(3rem, 7vw, 4rem);
+  height: auto;
+  filter: drop-shadow(0 0 0.8rem rgba(201, 168, 76, 0.13));
+}
+
+.piece-yin-yang-icon__light { fill: var(--bg); }
+.piece-yin-yang-icon__dark { fill: var(--text); }
+.piece-yin-yang-icon__outline {
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+}
+
+.piece--yin-yang .piece-body {
+  margin-bottom: 2.5rem;
+}
+
+@media (max-width: 480px) {
+  .piece--yin-yang .piece-header {
+    margin-bottom: 1.5rem;
+  }
+
+  .piece-yin-yang-marker--top {
+    margin-bottom: 2.25rem;
+  }
+
+  .piece-yin-yang-marker--bottom {
+    margin-bottom: 3rem;
+  }
+
+  .piece-yin-yang-icon {
+    width: 2.75rem;
+  }
+}
+
 /* ── PROSE BODY ───────────────────────────────────────────── */
 
 .piece-body {
