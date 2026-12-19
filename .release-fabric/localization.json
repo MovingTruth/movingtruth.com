@@ -6761,94 +6761,6 @@
       "coverage": {
         "policy": "translated"
       },
-      "id": "mt.content.0084",
-      "path": "content/gallery/24-shield-of-light.md",
-      "sourceSha256": "af7b8c5afbf315b83a9debed17a297292e3dad9db6cf196c26d4445f06cf3602",
-      "translations": {
-        "ar": {
-          "basis": "translated",
-          "review": "unreviewed",
-          "sourceBaseline": "af7b8c5afbf315b83a9debed17a297292e3dad9db6cf196c26d4445f06cf3602",
-          "translationSha256": "4e0e36dc6aaea56ae5985f45922307d67c742353877b722c09cb0931f2731e51"
-        },
-        "de": {
-          "basis": "translated",
-          "review": "unreviewed",
-          "sourceBaseline": "af7b8c5afbf315b83a9debed17a297292e3dad9db6cf196c26d4445f06cf3602",
-          "translationSha256": "514713c0e8743221f22cd265411e1bfb4a34d92cd11e523ed660921db6b7a08d"
-        },
-        "es": {
-          "basis": "translated",
-          "review": "unreviewed",
-          "sourceBaseline": "af7b8c5afbf315b83a9debed17a297292e3dad9db6cf196c26d4445f06cf3602",
-          "translationSha256": "072bfbf35f14b53532f08b4c1545a28ebecc732346b626fb17a7d79cf3ef85a0"
-        },
-        "fr": {
-          "basis": "translated",
-          "review": "unreviewed",
-          "sourceBaseline": "af7b8c5afbf315b83a9debed17a297292e3dad9db6cf196c26d4445f06cf3602",
-          "translationSha256": "d03c71e549db722d988f8b027b08c215f401219a4d5136a09fb203feb532ee6d"
-        },
-        "hi": {
-          "basis": "translated",
-          "review": "unreviewed",
-          "sourceBaseline": "af7b8c5afbf315b83a9debed17a297292e3dad9db6cf196c26d4445f06cf3602",
-          "translationSha256": "c61c1d04527a0868d7853d2286e6a788a5fca2d06e48c25d476c8112d93475cb"
-        },
-        "it": {
-          "basis": "translated",
-          "review": "unreviewed",
-          "sourceBaseline": "af7b8c5afbf315b83a9debed17a297292e3dad9db6cf196c26d4445f06cf3602",
-          "translationSha256": "724bec4bce99d39168fde7921173f691a67a5dd0b656bf60672bda075cfc1b20"
-        },
-        "ja": {
-          "basis": "translated",
-          "review": "unreviewed",
-          "sourceBaseline": "af7b8c5afbf315b83a9debed17a297292e3dad9db6cf196c26d4445f06cf3602",
-          "translationSha256": "772b7e507805549c7dc8f180abba1d1778e8f1a2ced935fade44404c7dd8591e"
-        },
-        "ko": {
-          "basis": "translated",
-          "review": "unreviewed",
-          "sourceBaseline": "af7b8c5afbf315b83a9debed17a297292e3dad9db6cf196c26d4445f06cf3602",
-          "translationSha256": "48a11c957cd4efcc149f9a5ba6e2b7ab39f5e05a9ba408a25ac216861c479f30"
-        },
-        "nl": {
-          "basis": "translated",
-          "review": "unreviewed",
-          "sourceBaseline": "af7b8c5afbf315b83a9debed17a297292e3dad9db6cf196c26d4445f06cf3602",
-          "translationSha256": "ec45505db1e21558d4ffa4d3af96946bf49e52409822703f0a5b001ae510fc0f"
-        },
-        "pt": {
-          "basis": "translated",
-          "review": "unreviewed",
-          "sourceBaseline": "af7b8c5afbf315b83a9debed17a297292e3dad9db6cf196c26d4445f06cf3602",
-          "translationSha256": "1ad137e650893027656b77c72cc304beb8b50ce203c42691a1efd197512387ef"
-        },
-        "ru": {
-          "basis": "translated",
-          "review": "unreviewed",
-          "sourceBaseline": "af7b8c5afbf315b83a9debed17a297292e3dad9db6cf196c26d4445f06cf3602",
-          "translationSha256": "b15f1fca58f1b337e5de18b716c0d2369d80f49dd7a2a0b8bc04b1848d3d9d24"
-        },
-        "th": {
-          "basis": "translated",
-          "review": "unreviewed",
-          "sourceBaseline": "af7b8c5afbf315b83a9debed17a297292e3dad9db6cf196c26d4445f06cf3602",
-          "translationSha256": "6975373d569ad2d13f3cfbb5c7c2d4641f2c45f8e53a94d1cac0634a2288d438"
-        },
-        "zh": {
-          "basis": "translated",
-          "review": "unreviewed",
-          "sourceBaseline": "af7b8c5afbf315b83a9debed17a297292e3dad9db6cf196c26d4445f06cf3602",
-          "translationSha256": "576461b9666e84a4c0011a371dd0212c74afca2647d2ada02d942cf199a6fc8e"
-        }
-      }
-    },
-    {
-      "coverage": {
-        "policy": "translated"
-      },
       "id": "mt.content.0085",
       "path": "content/gallery/25-women-of-the-cosmos.md",
       "sourceSha256": "b7b175edd055705be6a90344aea51990ff79c9a4ba4c4ae6863aaa0367d502e4",
@@ -20355,7 +20267,9 @@
   },
   "reaffirmations": [],
   "retired": {
-    "content": [],
+    "content": [
+      "mt.content.0084"
+    ],
     "interface": []
   },
   "schema": "release-fabric/hugo-localization@1",

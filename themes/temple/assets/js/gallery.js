@@ -3,6 +3,7 @@ document.addEventListener('DOMContentLoaded', function () {
 
   var current   = 0;
   var img       = document.getElementById('gallery-img');
+  var backdrop  = document.getElementById('gallery-backdrop');
   var titleEl   = document.getElementById('gallery-item-title');
   var captionEl = document.getElementById('gallery-item-caption');
   var infoEl    = document.getElementById('gallery-info');
@@ -17,6 +18,9 @@ document.addEventListener('DOMContentLoaded', function () {
 
     var item = MT_GALLERY[current];
 
+    // ── Mirror the selected work into the decorative blurred backdrop so
+    // extreme aspect ratios feel immersive without cropping the real image.
+    backdrop.src = item.src;
     img.style.opacity = '0';
     img.onload = function () { img.style.opacity = '1'; };
     img.src = item.src;
