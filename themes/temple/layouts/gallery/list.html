@@ -10,6 +10,9 @@
   <div class="gallery-stage">
     <button class="gallery-arrow gallery-arrow--prev" id="gallery-prev" aria-label="Previous image">&#8592;</button>
     <div class="gallery-image-wrap" id="gallery-image-wrap">
+      {{/* The blurred duplicate fills letterbox space for extreme aspect ratios;
+           aria-hidden keeps it from being announced as a second artwork. */}}
+      <img class="gallery-backdrop" id="gallery-backdrop" src="" alt="" aria-hidden="true" />
       <img class="gallery-img" id="gallery-img" src="" alt="" />
     </div>
     <button class="gallery-arrow gallery-arrow--next" id="gallery-next" aria-label="Next image">&#8594;</button>
