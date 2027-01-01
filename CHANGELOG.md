@@ -4,6 +4,10 @@
 
 ---
 
+## Unreleased
+
+- Removed “The Forest and Me” and “Move Through Time” from the gallery, including both site images and all 28 localized entries. Retired their stable IDs in the localization ledger.
+
 ## 2026-12-18
 
 - `themes/temple/layouts/gallery/list.html`, `themes/temple/assets/js/gallery.js`, and `themes/temple/assets/css/temple.css` — Let gallery artwork use the full available stage and lightbox dimensions before applying `object-fit: contain`. Portrait compositions now scale up on large displays, while a dim blurred echo of the selected work fills otherwise empty letterbox space. The complete original remains sharp, uncropped, accessible, and zoomable above it.
