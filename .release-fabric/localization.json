@@ -7113,94 +7113,6 @@
       "coverage": {
         "policy": "translated"
       },
-      "id": "mt.content.0089",
-      "path": "content/gallery/29-the-forest-and-me.md",
-      "sourceSha256": "db0cb8c0bf54db130ff62d0a9b187818e4bf1629c68beaff7940c490ea475e71",
-      "translations": {
-        "ar": {
-          "basis": "translated",
-          "review": "unreviewed",
-          "sourceBaseline": "db0cb8c0bf54db130ff62d0a9b187818e4bf1629c68beaff7940c490ea475e71",
-          "translationSha256": "30f633d4bdc39212934fe62eb07c18662053c436d40380c2b7acba801ab8458a"
-        },
-        "de": {
-          "basis": "translated",
-          "review": "unreviewed",
-          "sourceBaseline": "db0cb8c0bf54db130ff62d0a9b187818e4bf1629c68beaff7940c490ea475e71",
-          "translationSha256": "3d75d80a9b4d8b7c8bb1cedb7f51047973680fada62b273f74bcebaa363586e1"
-        },
-        "es": {
-          "basis": "translated",
-          "review": "unreviewed",
-          "sourceBaseline": "db0cb8c0bf54db130ff62d0a9b187818e4bf1629c68beaff7940c490ea475e71",
-          "translationSha256": "fa6bf67bd5ade3d378581b379140428ccda41e4b3382705077d1f658d02eeecb"
-        },
-        "fr": {
-          "basis": "translated",
-          "review": "unreviewed",
-          "sourceBaseline": "db0cb8c0bf54db130ff62d0a9b187818e4bf1629c68beaff7940c490ea475e71",
-          "translationSha256": "46f773e903571398744cd26f932ae08ebf2b98c23b737272cf1c861added8a99"
-        },
-        "hi": {
-          "basis": "translated",
-          "review": "unreviewed",
-          "sourceBaseline": "db0cb8c0bf54db130ff62d0a9b187818e4bf1629c68beaff7940c490ea475e71",
-          "translationSha256": "96b5c22723f7d657452bccb43ad828e8fc820d9de6050ba6ac2de589e760f231"
-        },
-        "it": {
-          "basis": "translated",
-          "review": "unreviewed",
-          "sourceBaseline": "db0cb8c0bf54db130ff62d0a9b187818e4bf1629c68beaff7940c490ea475e71",
-          "translationSha256": "f0b3f4e15e633eec17303b58c3bd55d09804afdfc7c65f6fae945f7e36ae70ff"
-        },
-        "ja": {
-          "basis": "translated",
-          "review": "unreviewed",
-          "sourceBaseline": "db0cb8c0bf54db130ff62d0a9b187818e4bf1629c68beaff7940c490ea475e71",
-          "translationSha256": "a223ce0a118333b9dd4332617541d626cf8a9f66437f2681fe4a6cb9cee43351"
-        },
-        "ko": {
-          "basis": "translated",
-          "review": "unreviewed",
-          "sourceBaseline": "db0cb8c0bf54db130ff62d0a9b187818e4bf1629c68beaff7940c490ea475e71",
-          "translationSha256": "ea62e317eae34d9dce9132e9f720638c3c50af2ecbd429bdb0cdaced3704982d"
-        },
-        "nl": {
-          "basis": "translated",
-          "review": "unreviewed",
-          "sourceBaseline": "db0cb8c0bf54db130ff62d0a9b187818e4bf1629c68beaff7940c490ea475e71",
-          "translationSha256": "3a1a7ef2ec9c984b992598712ce7fd4ac6cde8a2d3a829fa2c09eac513726846"
-        },
-        "pt": {
-          "basis": "translated",
-          "review": "unreviewed",
-          "sourceBaseline": "db0cb8c0bf54db130ff62d0a9b187818e4bf1629c68beaff7940c490ea475e71",
-          "translationSha256": "0cd84c5a9ed416cff33251b93d0a6eed249dfb50d302da0d0dd186a65ad75ebb"
-        },
-        "ru": {
-          "basis": "translated",
-          "review": "unreviewed",
-          "sourceBaseline": "db0cb8c0bf54db130ff62d0a9b187818e4bf1629c68beaff7940c490ea475e71",
-          "translationSha256": "ee2904ea9b706075bee8a8554b377ee0c044faca3b19a684783d27f84d1340b8"
-        },
-        "th": {
-          "basis": "translated",
-          "review": "unreviewed",
-          "sourceBaseline": "db0cb8c0bf54db130ff62d0a9b187818e4bf1629c68beaff7940c490ea475e71",
-          "translationSha256": "9fa818edf8b530a164c813b561866c4342abb79337475762a9ae2abcf32984ae"
-        },
-        "zh": {
-          "basis": "translated",
-          "review": "unreviewed",
-          "sourceBaseline": "db0cb8c0bf54db130ff62d0a9b187818e4bf1629c68beaff7940c490ea475e71",
-          "translationSha256": "62bba26075aa10fcf0c1bb5a7bcb43ab733a6f08160b62c87988ce27d3d725d9"
-        }
-      }
-    },
-    {
-      "coverage": {
-        "policy": "translated"
-      },
       "id": "mt.content.0090",
       "path": "content/gallery/30-freedom.md",
       "sourceSha256": "a26d84b0c6b685cbe1c26ba42490cefd9831d6b3c6dab139a05884ec1e519165",
@@ -7546,94 +7458,6 @@
           "review": "unreviewed",
           "sourceBaseline": "dfda94633f07adca8297a7443739d808345a2a99d39efc943c88aae17232fa77",
           "translationSha256": "cab6a29a06de635d9461cf8fa1df2fb98a4d2f277d2f58099bd5ffb84b27ee2d"
-        }
-      }
-    },
-    {
-      "coverage": {
-        "policy": "translated"
-      },
-      "id": "mt.content.0094",
-      "path": "content/gallery/34-move-through-time.md",
-      "sourceSha256": "f90a5015cfa00832dc5138261a9c15e9022913869d6316d622e5e9379a746351",
-      "translations": {
-        "ar": {
-          "basis": "translated",
-          "review": "unreviewed",
-          "sourceBaseline": "f90a5015cfa00832dc5138261a9c15e9022913869d6316d622e5e9379a746351",
-          "translationSha256": "26596f9c9144c4d54b3ca3e93f0435431a3ef00b9c1efa5c657f948e2fe8442b"
-        },
-        "de": {
-          "basis": "translated",
-          "review": "unreviewed",
-          "sourceBaseline": "f90a5015cfa00832dc5138261a9c15e9022913869d6316d622e5e9379a746351",
-          "translationSha256": "f4daa7bb7524aa10f29d66ed0fc11e99ffb95465c8c2cf631bf113d203453615"
-        },
-        "es": {
-          "basis": "translated",
-          "review": "unreviewed",
-          "sourceBaseline": "f90a5015cfa00832dc5138261a9c15e9022913869d6316d622e5e9379a746351",
-          "translationSha256": "dd166fcb8f83843bda44e89bfe00ce745bb9096d7a42ea6c87e07979697f1aae"
-        },
-        "fr": {
-          "basis": "translated",
-          "review": "unreviewed",
-          "sourceBaseline": "f90a5015cfa00832dc5138261a9c15e9022913869d6316d622e5e9379a746351",
-          "translationSha256": "80fdf0090fd26ea64b481d409def8083223f185c3e7a457f865ce83871d8266c"
-        },
-        "hi": {
-          "basis": "translated",
-          "review": "unreviewed",
-          "sourceBaseline": "f90a5015cfa00832dc5138261a9c15e9022913869d6316d622e5e9379a746351",
-          "translationSha256": "8a24ee990f7512907fd42c261a3a1a8fc7fa8ca3a9e7d61abfbbcd1b9baedded"
-        },
-        "it": {
-          "basis": "translated",
-          "review": "unreviewed",
-          "sourceBaseline": "f90a5015cfa00832dc5138261a9c15e9022913869d6316d622e5e9379a746351",
-          "translationSha256": "03cc8541ab22fbfc79f1ee6a8c7dde9f421e39d4a1aae18b4c4ec39e6061f235"
-        },
-        "ja": {
-          "basis": "translated",
-          "review": "unreviewed",
-          "sourceBaseline": "f90a5015cfa00832dc5138261a9c15e9022913869d6316d622e5e9379a746351",
-          "translationSha256": "275ac7b4de023fc951ad99489029d4d812cdd189bc6323cd2f6b3cb481886d1f"
-        },
-        "ko": {
-          "basis": "translated",
-          "review": "unreviewed",
-          "sourceBaseline": "f90a5015cfa00832dc5138261a9c15e9022913869d6316d622e5e9379a746351",
-          "translationSha256": "92a3a6817ba5effe25e5913dfb802b3bc708101b278e7daa11a0dbc9c9f1e8cc"
-        },
-        "nl": {
-          "basis": "translated",
-          "review": "unreviewed",
-          "sourceBaseline": "f90a5015cfa00832dc5138261a9c15e9022913869d6316d622e5e9379a746351",
-          "translationSha256": "69c72753cd13bef74423bcbc033e897cb36e1e0d09c72ef0a2c9af6f5c9b97c1"
-        },
-        "pt": {
-          "basis": "translated",
-          "review": "unreviewed",
-          "sourceBaseline": "f90a5015cfa00832dc5138261a9c15e9022913869d6316d622e5e9379a746351",
-          "translationSha256": "46f31385c0c8d0aec2638c6d7755da82c8c4411565405a4d4147cddc8a961ad4"
-        },
-        "ru": {
-          "basis": "translated",
-          "review": "unreviewed",
-          "sourceBaseline": "f90a5015cfa00832dc5138261a9c15e9022913869d6316d622e5e9379a746351",
-          "translationSha256": "2fe138dc8b627a0a6f9263cfc0eb0df28658b9f29a8ab88c963ab3044625aeb4"
-        },
-        "th": {
-          "basis": "translated",
-          "review": "unreviewed",
-          "sourceBaseline": "f90a5015cfa00832dc5138261a9c15e9022913869d6316d622e5e9379a746351",
-          "translationSha256": "194ff69564fbaaa36636411a28cdc68a9d67992db5d67ad2ffa952da87608f16"
-        },
-        "zh": {
-          "basis": "translated",
-          "review": "unreviewed",
-          "sourceBaseline": "f90a5015cfa00832dc5138261a9c15e9022913869d6316d622e5e9379a746351",
-          "translationSha256": "7e29fba0d20a4150d808838299642e89fcf036d8c76704f322cb552d35811e84"
         }
       }
     },
@@ -20268,7 +20092,9 @@
   "reaffirmations": [],
   "retired": {
     "content": [
-      "mt.content.0084"
+      "mt.content.0084",
+      "mt.content.0089",
+      "mt.content.0094"
     ],
     "interface": []
   },
